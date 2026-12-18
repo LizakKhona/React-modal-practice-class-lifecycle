@@ -1,0 +1,9 @@
+.openBtn {
+    width: 100px;
+    border-radius: 10px;
+    background-color: blue;
+    color: white;
+    border: 2px dashed yellow;
+    padding: 5px 10px;
+    margin: 0 auto;
+}
